@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinematic 3D Story"
+  short_description: "Direct and edit expressive 3D animated shorts"
+  default_prompt: "Use $cinematic-3d-story to turn my idea into a 60-second 3D adventure with expressive acting, a moving camera, and a sound mix."

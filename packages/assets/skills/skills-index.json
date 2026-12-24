@@ -876,6 +876,27 @@
   "docFile": "docs/chart-animation.md"
  },
  {
+  "name": "cinematic-3d-story",
+  "description": "Direct, edit or critique cinematic 3D animated stories with expressive characters, minimal dialogue, moving cameras and layered sound. Use for fantasy rescue shorts, creature chases, emotional animation, or requests like \"is reel jaisi 3D kahani banao\" and \"proper movement aur expressions chahiye\".",
+  "tags": [
+   "3d",
+   "animation",
+   "story",
+   "character",
+   "cinematography",
+   "sound-design",
+   "shorts",
+   "fantasy"
+  ],
+  "category": "3d/animation",
+  "appFeature": null,
+  "license": "own",
+  "source": "workspace:skills",
+  "priority": 2,
+  "offlineOk": true,
+  "docFile": "docs/cinematic-3d-story.md"
+ },
+ {
   "name": "cinematic-phone",
   "description": "Cinematic Phone video-editing style for Claude: Phone footage graded like film: wide letterbox, teal-orange tone, a serif title card and quiet subtitles. Use for travel, lifestyle, vlogs, b-roll stories, mood pieces shot on a phone. Turns a raw clip into a finished 9:16 edit with the video-studio-core engine (transcribe, auto-cut, motion graphics, sound, grade).",
   "tags": [
