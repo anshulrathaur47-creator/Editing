@@ -75,6 +75,7 @@ export function panel(w, h, px, draw, { k = 0.74, transparent = false } = {}) {
   const c = document.createElement('canvas'); c.width = px; c.height = Math.round(px * h / w); const g = c.getContext('2d');
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
   const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: t, color: new THREE.Color(k, k, k), transparent, depthWrite: !transparent, side: transparent ? THREE.DoubleSide : THREE.FrontSide, fog: false }));
+  if (transparent) m.renderOrder = 2; // keep glass panels above the translucent floor
   m.redraw = (...a) => { g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, c.width, c.height); draw(g, c.width, c.height, ...a); t.needsUpdate = true; };
   return m;
 }
